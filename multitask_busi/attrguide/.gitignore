@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.log
+
+logs/
+runs/
+weights/*
+!weights/README.md
+
+data/Dataset_BUSI_with_GT/
+data/Dataset_BUSI_with_GT_128/
+data/Curated_BUSI_128/
+data/BUS_UCLM_postprocessed_128/
+
+.idea/
+.vscode/
+.DS_Store
