@@ -1,9 +1,9 @@
-# AttrGuide-BUSI-Reproduction
+# BUSI Multi-task Reproduction
 
-This repository provides the code needed to reproduce the BUSI experiments for:
+This folder provides the code needed to reproduce the BUSI multi-task experiments for:
 
 1. the baseline multi-task breast ultrasound segmentation and classification model;
-2. the attribute-guided multi-task model.
+2. the AttrGuide-enhanced multi-task model.
 
 Both experiments use the same Curated BUSI preprocessing pipeline.
 
@@ -11,8 +11,8 @@ Both experiments use the same Curated BUSI preprocessing pipeline.
 
 ```bash
 # Clone the repository
-git clone https://github.com/zhaobo253-crypto/AttrGuide-BUSI-Reproduction.git
-cd AttrGuide-BUSI-Reproduction
+git clone https://github.com/zhaobo253-crypto/AttrGuide.git
+cd AttrGuide/multitask_busi
 
 # Create and activate the environment
 conda create -n attrguide-busi python=3.9 -y
@@ -45,7 +45,7 @@ bash scripts/train_multitask.sh
 cd ..
 ```
 
-Run the attribute-guided multi-task experiment:
+Run the AttrGuide-enhanced multi-task experiment:
 
 ```bash
 cd attrguide
@@ -67,11 +67,36 @@ The classification accuracy is reported in:
 classification_results.xlsx
 ```
 
+## Pretrained Weights
+
+The pretrained checkpoints for the BUSI multi-task experiments are available via Baidu Netdisk:
+
+```text
+Link: https://pan.baidu.com/s/18Ty5TMX2WRBkhU_5C99Iqg?pwd=7gas
+Extraction code: 7gas
+```
+
+After downloading, place the files as follows:
+
+```text
+baseline/weights/
+  fold_0/model_fold_0
+  fold_1/model_fold_1
+  fold_2/model_fold_2
+  fold_3/model_fold_3
+
+attrguide/weights/
+  fold_0/model_fold_0
+  fold_1/model_fold_1
+  fold_2/model_fold_2
+  fold_3/model_fold_3
+```
+
 ## Repository Structure
 
 ```text
 baseline/     Baseline multi-task model
-attrguide/    Attribute-guided multi-task model
+attrguide/    AttrGuide-enhanced multi-task model
 ```
 
 Each subdirectory contains its own README, configuration file, preprocessing script, and training script.
